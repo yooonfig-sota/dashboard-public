@@ -1,0 +1,758 @@
+{
+  "version": 20,
+  "assets": [
+    {
+      "file": "room.png",
+      "source": "AI-generated original background based on approved concept",
+      "status": "prototype",
+      "note": "Not an editable tile atlas; collision rectangles are approximations"
+    },
+    {
+      "file": "jelly.png",
+      "source": "AI-generated using owner's publicly accessible cat photos as reference",
+      "status": "prototype",
+      "note": "Approved round-eyed Jelly base reference. Activities and guest sprites now use separate atlases."
+    },
+    {
+      "file": "guest-british.png",
+      "source": "AI-generated original guest cat animation atlas",
+      "status": "prototype",
+      "note": "First 16 frames used for 4-direction walking. British side views regenerated as bipedal. Idle uses dedicated complete body/tail rigs.",
+      "frames": "Explicit alpha-component rectangles in app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-siamese.png",
+      "source": "AI-generated original guest cat animation atlas",
+      "status": "prototype",
+      "note": "First 16 frames used for 4-direction walking. British side views regenerated as bipedal. Idle uses dedicated complete body/tail rigs.",
+      "frames": "Explicit alpha-component rectangles in app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-tuxedo.png",
+      "source": "AI-generated original guest cat animation atlas",
+      "status": "prototype",
+      "note": "First 16 frames used for 4-direction walking. British side views regenerated as bipedal. Idle uses dedicated complete body/tail rigs.",
+      "frames": "Explicit alpha-component rectangles in app/components/sprite-frames.json"
+    },
+    {
+      "file": "jelly-actions.png",
+      "source": "AI-generated using approved Jelly character reference",
+      "status": "prototype",
+      "grid": {
+        "columns": 3,
+        "rows": 2
+      },
+      "actions": [
+        "rest",
+        "sleep",
+        "eat",
+        "exercise",
+        "read",
+        "work"
+      ],
+      "note": "Actual component rectangles, not uniform cells. Index 0 is replaced by dedicated idle rig."
+    },
+    {
+      "file": "jelly-idle.png",
+      "source": "AI-generated from approved Jelly reference",
+      "status": "prototype",
+      "grid": {
+        "columns": 4,
+        "rows": 1
+      },
+      "note": "Retired reference sheet, not rendered. Replaced by complete rig-jelly body and tail."
+    },
+    {
+      "file": "rig-jelly.png",
+      "source": "AI-generated complete body-without-tail plus separately drawn full tail",
+      "status": "prototype",
+      "frames": "Explicit body/tail rectangles in sprite-frames.json",
+      "note": "Tail base rotates behind an intact body; no CSS clipping of a whole cat image."
+    },
+    {
+      "file": "rig-british.png",
+      "source": "AI-generated complete body-without-tail plus separately drawn full tail",
+      "status": "prototype",
+      "frames": "Explicit body/tail rectangles in sprite-frames.json",
+      "note": "Tail base rotates behind an intact body; no CSS clipping of a whole cat image."
+    },
+    {
+      "file": "rig-siamese.png",
+      "source": "AI-generated complete body-without-tail plus separately drawn full tail",
+      "status": "prototype",
+      "frames": "Explicit body/tail rectangles in sprite-frames.json",
+      "note": "Tail base rotates behind an intact body; no CSS clipping of a whole cat image."
+    },
+    {
+      "file": "rig-tuxedo.png",
+      "source": "AI-generated complete body-without-tail plus separately drawn full tail",
+      "status": "prototype",
+      "frames": "Explicit body/tail rectangles in sprite-frames.json",
+      "note": "Tail base rotates behind an intact body; no CSS clipping of a whole cat image."
+    },
+    {
+      "file": "jelly-rest.png",
+      "source": "AI-generated from approved Jelly character reference",
+      "status": "prototype",
+      "frames": "Three actual alpha-component rectangles in sprite-frames.json, never uniform grid cropping",
+      "poses": [
+        "sofa side lounge",
+        "seated reading at table",
+        "belly-up bed lounging"
+      ],
+      "note": "Complete attached tails. Separate whole-body poses; subtle breathing/tilt use CSS and honor reduced motion."
+    },
+    {
+      "file": "jelly-walk.png",
+      "source": "AI-generated from approved Jelly character reference",
+      "status": "prototype",
+      "frames": "16 alpha-component rectangles in sprite-frames.json",
+      "note": "Bipedal down/up/left/right walking cycles. Generated prototype with minor texture variation; idle uses complete body/tail rig."
+    },
+    {
+      "file": "guest-orange-tabby.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "치즈 태비",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-silver-tabby.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "아메리칸 쇼트헤어",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-russian-blue.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "러시안 블루",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-ragdoll.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "랙돌",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-maine-coon.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "메인쿤",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-norwegian.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "노르웨이숲",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-persian.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "페르시안",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-angora.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "터키시 앙고라",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-bengal.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "벵갈",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-abyssinian.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "아비시니안",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-sphynx.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "스핑크스",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-scottish-fold.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "스코티시 폴드",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-bombay.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "봄베이",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-birman.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "버만",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-oriental.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "오리엔탈 쇼트헤어",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-tortoiseshell.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "카오스",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "guest-snowshoe.png",
+      "source": "AI-generated original variant using the approved British walking/idle art as style and anatomy references",
+      "status": "prototype",
+      "character": "스노우슈",
+      "frames": "16 rendered bipedal walking frames with explicit source rectangles; most sheets also contain idle parts",
+      "note": "Neutral closed mouth; four walking directions. Metadata uses actual alpha components, not uniform grid clipping."
+    },
+    {
+      "file": "rig-maine-coon.png",
+      "source": "AI-generated dedicated full standing body and complete tail matching approved rig proportions",
+      "status": "prototype",
+      "frames": "Separate complete body and full tail components",
+      "note": "Replaces the undersized idle part in the combined sheet. Idle body height is calibrated to the same breed walking head width."
+    },
+    {
+      "file": "rig-orange-tabby.png",
+      "source": "AI-generated dedicated full standing body and complete tail matching approved rig proportions",
+      "status": "prototype",
+      "frames": "Separate complete body and full tail components",
+      "note": "Replaces the undersized idle part in the combined sheet. Idle body height is calibrated to the same breed walking head width."
+    },
+    {
+      "file": "rig-angora.png",
+      "source": "AI-generated dedicated full standing body and complete tail matching approved rig proportions",
+      "status": "prototype",
+      "frames": "Separate complete body and full tail components",
+      "note": "Replaces the undersized idle part in the combined sheet. Idle body height is calibrated to the same breed walking head width."
+    },
+    {
+      "file": "guest-angora-outfit.png",
+      "source": "AI-generated original clothing edit referencing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 walking poses in first four rows, followed by idle body and complete tail",
+      "note": "S celestial cape and gold trim for Angora; A simple clothes for British, orange tabby and Russian Blue. Runtime uses original separate Angora outfit idle rig for proportions."
+    },
+    {
+      "file": "guest-british-outfit.png",
+      "source": "AI-generated original clothing edit referencing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 walking poses in first four rows, followed by idle body and complete tail",
+      "note": "S celestial cape and gold trim for Angora; A simple clothes for British, orange tabby and Russian Blue. Runtime uses original separate Angora outfit idle rig for proportions."
+    },
+    {
+      "file": "guest-orange-tabby-outfit.png",
+      "source": "AI-generated original clothing edit referencing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 walking poses in first four rows, followed by idle body and complete tail",
+      "note": "S celestial cape and gold trim for Angora; A simple clothes for British, orange tabby and Russian Blue. Runtime uses original separate Angora outfit idle rig for proportions."
+    },
+    {
+      "file": "guest-russian-blue-outfit.png",
+      "source": "AI-generated original clothing edit referencing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 walking poses in first four rows, followed by idle body and complete tail",
+      "note": "S celestial cape and gold trim for Angora; A simple clothes for British, orange tabby and Russian Blue. Runtime uses original separate Angora outfit idle rig for proportions."
+    },
+    {
+      "file": "rig-angora-outfit.png",
+      "source": "AI-generated full-proportion clothed Angora body and complete tail matching S walking outfit",
+      "status": "prototype",
+      "note": "Separate idle anatomy avoids squat pose; head width calibrated against front walking frames."
+    },
+    {
+      "file": "guest-tuxedo-outfit.png",
+      "source": "AI-generated clothing edit referencing the existing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 four-direction walking poses, front standing idle body without tail and one complete separate tail",
+      "note": "A-tier charcoal jacket and navy tie. Existing face, coat and biped style retained. Idle head width calibrated against front walking; no detached costume overlays."
+    },
+    {
+      "file": "guest-ragdoll-outfit.png",
+      "source": "AI-generated clothing edit referencing the existing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 four-direction walking poses, front standing idle body without tail and one complete separate tail",
+      "note": "A-tier powder blue knit pullover. Existing face, coat and biped style retained. Idle head width calibrated against front walking; no detached costume overlays."
+    },
+    {
+      "file": "guest-bengal-outfit.png",
+      "source": "AI-generated clothing edit referencing the existing approved same-breed atlas",
+      "status": "prototype",
+      "frames": "16 four-direction walking poses, front standing idle body without tail and one complete separate tail",
+      "note": "A-tier tan safari jacket. Existing face, coat and biped style retained. Idle head width calibrated against front walking; no detached costume overlays."
+    },
+    {
+      "file": "rig-ragdoll-outfit.png",
+      "source": "AI-generated full-proportion standing Ragdoll body and complete tail matching its A-tier knit walking outfit",
+      "status": "prototype",
+      "note": "Dedicated standing rig replaces short combined-sheet idle; head width calibrated against front walking."
+    },
+    {
+      "file": "guest-munchkin-outfit.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "먼치킨: 오커 워크 재킷. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-devon-rex-outfit.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "데본 렉스: 러스티 니트. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-selkirk-rex-outfit.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "셀커크 렉스: 틸 더플 코트. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-turkish-van-outfit.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "터키시 반: 스트라이프 셔츠. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-somali-outfit.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "소말리: 포레스트 조끼. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-exotic-shorthair-outfit.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "엑조틱 쇼트헤어: 테라코타 카디건. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-burmese.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "버미즈: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-chartreux.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "샤트룩스: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-american-curl.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "아메리칸 컬: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-ocicat.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "오시캣: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-singapura.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "싱가푸라: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-himalayan.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "히말라얀: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-khao-manee.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "카오마니: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-ragamuffin.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "라가머핀: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited."
+    },
+    {
+      "file": "guest-nebelung.png",
+      "source": "AI-generated original breed atlas based on approved 2D guest sprite style",
+      "status": "prototype",
+      "frames": "16 four-direction walking frames followed by complete idle body and separate full tail",
+      "note": "네벨룽: B-tier base fur; no clothing. Existing cat IDs and assets preserved. Complete alpha parts and head scale audited. Walking tail redrawn as compact curls to prevent side-view clipping without shrinking the cat or changing the renderer."
+    },
+    {
+      "file": "no-spend-poster.svg",
+      "source": "Original vector pixel-art poster made for this room",
+      "status": "original",
+      "note": "Previous portrait poster, retained for older cached public pages. Current room uses no-spend-poster-wide.svg."
+    },
+    {
+      "file": "room-no-left-window.png",
+      "source": "AI image edit of original room.png: replace left window and curtains with matching plaster wall",
+      "status": "prototype",
+      "note": "Current room background. Original room.png preserved. Right window, furniture and room coordinates retained."
+    },
+    {
+      "file": "no-spend-poster-wide.svg",
+      "source": "Original vector pixel-art poster made for this room",
+      "status": "original",
+      "note": "Landscape 320x100 pixel frame with enlarged Korean headline; mounted on the wall replacing the left window. Shared by public and owner rooms."
+    },
+    {
+      "file": "neighborhood.svg",
+      "source": "Original hand-authored SVG pixel map",
+      "status": "prototype",
+      "note": "집 앞 산책길: 집, 벤치, 꽃밭, 연못. 고정 화면과 별도 충돌 영역 사용. 외부 게임 에셋 미사용."
+    },
+    {
+      "file": "world/spring.webp",
+      "source": "AI-generated original coastal life-game landscape; seasonal variants preserve the spring reference layout",
+      "status": "prototype",
+      "note": "1536x1024 spring world background, lossless WebP conversion verified pixel-identical to generated PNG. Visible region is cropped by a following camera; separate paths, colliders and foreground masks are authored in outdoor-world.ts. No existing game assets used."
+    },
+    {
+      "file": "world/summer.webp",
+      "source": "AI-generated original coastal life-game landscape; seasonal variants preserve the spring reference layout",
+      "status": "prototype",
+      "note": "1536x1024 summer world background, lossless WebP conversion verified pixel-identical to generated PNG. Visible region is cropped by a following camera; separate paths, colliders and foreground masks are authored in outdoor-world.ts. No existing game assets used."
+    },
+    {
+      "file": "world/autumn.webp",
+      "source": "AI-generated original coastal life-game landscape; seasonal variants preserve the spring reference layout",
+      "status": "prototype",
+      "note": "1536x1024 autumn world background, lossless WebP conversion verified pixel-identical to generated PNG. Visible region is cropped by a following camera; separate paths, colliders and foreground masks are authored in outdoor-world.ts. No existing game assets used."
+    },
+    {
+      "file": "world/winter.webp",
+      "source": "AI-generated original coastal life-game landscape; seasonal variants preserve the spring reference layout",
+      "status": "prototype",
+      "note": "1536x1024 winter world background, lossless WebP conversion verified pixel-identical to generated PNG. Visible region is cropped by a following camera; separate paths, colliders and foreground masks are authored in outdoor-world.ts. No existing game assets used."
+    },
+    {
+      "file": "tiles/props-spring.webp",
+      "source": "사용자 승인에 따라 생성한 독자적인 계절별 픽셀 RPG 오브젝트 시트",
+      "status": "prototype",
+      "note": "4×4 모듈 배치, 각 칸의 알파 경계와 원본 비율로 렌더링. 지형·충돌은 world-tiles.ts의 별도 데이터. Lossless WebP."
+    },
+    {
+      "file": "tiles/props-summer.webp",
+      "source": "사용자 승인에 따라 생성한 독자적인 계절별 픽셀 RPG 오브젝트 시트",
+      "status": "prototype",
+      "note": "4×4 모듈 배치, 각 칸의 알파 경계와 원본 비율로 렌더링. 지형·충돌은 world-tiles.ts의 별도 데이터. Lossless WebP."
+    },
+    {
+      "file": "tiles/props-autumn.webp",
+      "source": "사용자 승인에 따라 생성한 독자적인 계절별 픽셀 RPG 오브젝트 시트",
+      "status": "prototype",
+      "note": "4×4 모듈 배치, 각 칸의 알파 경계와 원본 비율로 렌더링. 지형·충돌은 world-tiles.ts의 별도 데이터. Lossless WebP."
+    },
+    {
+      "file": "tiles/props-winter.webp",
+      "source": "사용자 승인에 따라 생성한 독자적인 계절별 픽셀 RPG 오브젝트 시트",
+      "status": "prototype",
+      "note": "4×4 모듈 배치, 각 칸의 알파 경계와 원본 비율로 렌더링. 지형·충돌은 world-tiles.ts의 별도 데이터. Lossless WebP."
+    },
+    {
+      "file": "tiles/hatch-egg.webp",
+      "source": "사용자 요청으로 새로 생성한 독자적인 투명 도트 알",
+      "status": "prototype",
+      "note": "껍데기 두 레이어만 분리. 고양이 원본과 Canvas는 유지."
+    },
+    {
+      "file": "tiles/grove-spring.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "16종 수목·식생, 실제 알파 경계로 분리. 고정 시드 군락과 다양한 크기. 생성 원본 보존, lossless WebP."
+    },
+    {
+      "file": "tiles/ground-spring.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "잔디·흙길·돌 포장·모래 각 4변형. 2×2 이동 칸에 이어 그리는 도트 질감. 생성 원본 보존, 고품질 WebP(95), 전송량 절감."
+    },
+    {
+      "file": "tiles/grove-summer.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "16종 수목·식생, 실제 알파 경계로 분리. 고정 시드 군락과 다양한 크기. 생성 원본 보존, lossless WebP."
+    },
+    {
+      "file": "tiles/ground-summer.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "잔디·흙길·돌 포장·모래 각 4변형. 2×2 이동 칸에 이어 그리는 도트 질감. 생성 원본 보존, 고품질 WebP(95), 전송량 절감."
+    },
+    {
+      "file": "tiles/grove-autumn.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "16종 수목·식생, 실제 알파 경계로 분리. 고정 시드 군락과 다양한 크기. 생성 원본 보존, lossless WebP."
+    },
+    {
+      "file": "tiles/ground-autumn.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "잔디·흙길·돌 포장·모래 각 4변형. 2×2 이동 칸에 이어 그리는 도트 질감. 생성 원본 보존, 고품질 WebP(95), 전송량 절감."
+    },
+    {
+      "file": "tiles/grove-winter.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "16종 수목·식생, 실제 알파 경계로 분리. 고정 시드 군락과 다양한 크기. 생성 원본 보존, lossless WebP."
+    },
+    {
+      "file": "tiles/ground-winter.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 도트 아트",
+      "status": "prototype",
+      "note": "잔디·흙길·돌 포장·모래 각 4변형. 2×2 이동 칸에 이어 그리는 도트 질감. 생성 원본 보존, 고품질 WebP(95), 전송량 절감."
+    },
+    {
+      "file": "guest-siberian.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "개별 0.1% S급. 네 방향 16개 보행 프레임.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "rig-siberian.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "완전한 정면 대기 몸과 별도 꼬리. 원본 비율·얼굴 크기 보정, lossless WebP.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-balinese.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "개별 0.1% S급. 네 방향 16개 보행 프레임.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "rig-balinese.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "완전한 정면 대기 몸과 별도 꼬리. 원본 비율·얼굴 크기 보정, lossless WebP.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-laperm.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "개별 0.1% S급. 네 방향 16개 보행 프레임.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "rig-laperm.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "완전한 정면 대기 몸과 별도 꼬리. 원본 비율·얼굴 크기 보정, lossless WebP.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-japanese-bobtail.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "개별 0.1% S급. 네 방향 16개 보행 프레임.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "rig-japanese-bobtail.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "완전한 정면 대기 몸과 별도 꼬리. 원본 비율·얼굴 크기 보정, lossless WebP.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-toyger.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "개별 0.1% S급. 네 방향 16개 보행 프레임.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "rig-toyger.webp",
+      "source": "기존 도트 스타일을 참고해 생성한 신규 S급 고양이의 독자 아트",
+      "status": "prototype",
+      "note": "완전한 정면 대기 몸과 별도 꼬리. 원본 비율·얼굴 크기 보정, lossless WebP.",
+      "frames": "실제 알파 경계: app/components/sprite-frames.json"
+    },
+    {
+      "file": "guest-american-bobtail-outfit.png",
+      "source": "AI로 생성한 독자 S급 고양이 아틀라스",
+      "status": "prototype",
+      "note": "4방향 16보행 + 전용 대기 몸/꼬리. 생성 원본 픽셀 유지.",
+      "frames": "app/components/sprite-frames.json의 실제 알파 경계"
+    },
+    {
+      "file": "guest-egyptian-mau-outfit.png",
+      "source": "AI로 생성한 독자 S급 고양이 아틀라스",
+      "status": "prototype",
+      "note": "4방향 16보행 + 전용 대기 몸/꼬리. 생성 원본 픽셀 유지.",
+      "frames": "app/components/sprite-frames.json의 실제 알파 경계"
+    },
+    {
+      "file": "guest-savannah-outfit.png",
+      "source": "AI로 생성한 독자 S급 고양이 아틀라스",
+      "status": "prototype",
+      "note": "4방향 16보행 + 전용 대기 몸/꼬리. 생성 원본 픽셀 유지.",
+      "frames": "app/components/sprite-frames.json의 실제 알파 경계"
+    },
+    {
+      "file": "guest-neva-masquerade-outfit.png",
+      "source": "AI로 생성한 독자 S급 고양이 아틀라스",
+      "status": "prototype",
+      "note": "4방향 16보행 + 전용 대기 몸/꼬리. 생성 원본 픽셀 유지.",
+      "frames": "app/components/sprite-frames.json의 실제 알파 경계"
+    },
+    {
+      "file": "guest-cornish-rex-outfit.png",
+      "source": "AI로 생성한 독자 고양이 아틀라스",
+      "status": "prototype",
+      "note": "A는 실용 의상, B는 무의상. 4방향 16보행과 대기 몸/꼬리. 맹크스는 실제 무미종으로 꼬리 없음.",
+      "frames": "app/components/sprite-frames.json의 알파 경계"
+    },
+    {
+      "file": "guest-havana-brown-outfit.png",
+      "source": "AI로 생성한 독자 고양이 아틀라스",
+      "status": "prototype",
+      "note": "A는 실용 의상, B는 무의상. 4방향 16보행과 대기 몸/꼬리. 맹크스는 실제 무미종으로 꼬리 없음.",
+      "frames": "app/components/sprite-frames.json의 알파 경계"
+    },
+    {
+      "file": "guest-calico-outfit.png",
+      "source": "AI로 생성한 독자 고양이 아틀라스",
+      "status": "prototype",
+      "note": "A는 실용 의상, B는 무의상. 4방향 16보행과 대기 몸/꼬리. 맹크스는 실제 무미종으로 꼬리 없음.",
+      "frames": "app/components/sprite-frames.json의 알파 경계"
+    },
+    {
+      "file": "guest-manx.png",
+      "source": "AI로 생성한 독자 고양이 아틀라스",
+      "status": "prototype",
+      "note": "A는 실용 의상, B는 무의상. 4방향 16보행과 대기 몸/꼬리. 맹크스는 실제 무미종으로 꼬리 없음.",
+      "frames": "app/components/sprite-frames.json의 알파 경계"
+    },
+    {
+      "file": "guest-tonkinese.png",
+      "source": "AI로 생성한 독자 고양이 아틀라스",
+      "status": "prototype",
+      "note": "A는 실용 의상, B는 무의상. 4방향 16보행과 대기 몸/꼬리. 맹크스는 실제 무미종으로 꼬리 없음.",
+      "frames": "app/components/sprite-frames.json의 알파 경계"
+    },
+    {
+      "file": "guest-sokoke.png",
+      "source": "AI로 생성한 독자 고양이 아틀라스",
+      "status": "prototype",
+      "note": "A는 실용 의상, B는 무의상. 4방향 16보행과 대기 몸/꼬리. 맹크스는 실제 무미종으로 꼬리 없음.",
+      "frames": "app/components/sprite-frames.json의 알파 경계"
+    },
+    {
+      "file": "tiles/ginkgo-seasons.webp",
+      "source": "사용자 요청으로 생성한 독자적인 사계절 은행나무 도트 아틀라스",
+      "status": "prototype",
+      "note": "4열 변형 × 봄/여름/가을/겨울 4행. 잎이 풍성한 수직형 은행나무, 고정 군락 43그루. 실제 알파 경계로 분리해 원본 비율을 유지한다. 생성 도구의 원본을 보존하고 lossless WebP로 배포."
+    },
+    {
+      "file": "tiles/ginkgo-leaf.svg",
+      "source": "직접 제작한 32px 격자 원본 은행잎 도트 SVG",
+      "status": "prototype",
+      "note": "가을 은행잎 이벤트의 고정 타일 아이템. 황금빛 부채꼴 잎·잎맥·줄기·땅 그림자, 외부 게임 에셋 미사용."
+    },
+    {
+      "file": "tiles/ginkgo-map-sign.svg",
+      "source": "Original pixel SVG drawn in project",
+      "status": "prototype",
+      "note": "가을 은행나무 지도 표지판: 나무 게시판·접힌 지도·은행잎, 외부 게임 에셋 없음"
+    },
+    {
+      "file": "tiles/subtle-egg.png",
+      "source": "AI-generated edit of the existing hatch egg for the no-spend trial",
+      "status": "prototype",
+      "note": "은은한 푸른빛·연보랏빛의 A/S 전용 보상 알. 기존 알 파일은 유지."
+    },
+    {
+      "file": "churu.svg",
+      "source": "직접 제작한 원본 픽셀 SVG",
+      "status": "prototype",
+      "note": "일반 츄르 아이콘. 상점 주인은 기존 British 스프라이트와 신규 CSS 앞치마를 조합하며 원본 이미지는 수정하지 않음."
+    },
+    {
+      "file": "shop-exterior.webp",
+      "source": "기존 마을 props-autumn.webp를 스타일 참조해 이미지 생성 도구로 새로 제작한 고양이 용품점",
+      "status": "prototype",
+      "note": "세밀한 초록 기와·목재·석재·조명·발바닥 간판. 투명 배경. 원본 PNG는 generated_images에 보존하고 lossless WebP로 배포."
+    },
+    {
+      "file": "shop-interior.webp",
+      "source": "기존 room-no-left-window.png를 스타일 참조해 이미지 생성 도구로 새로 제작한 용품점 실내",
+      "status": "prototype",
+      "note": "식기·침구·캐리어·장난감 등 다양한 용품 진열. 문자·특정 상품명·캐릭터가 없는 배경. 계산대 앞판은 같은 이미지 레이어로 NPC를 자연스럽게 가린다. 원본 PNG 보존, lossless WebP."
+    },
+    {
+      "file": "bakery/lobby.webp",
+      "source": "기존 베이커리·용품점 실내를 참조해 이미지 생성 도구로 제작한 독자 로비",
+      "status": "prototype",
+      "note": "1210×1300. 원본 assets-source/bakery/lobby.png 보존. 빵 진열대·계산대·작업대·오븐과 통로. 캐릭터는 공식 스프라이트 별도 레이어. 기존 타이쿤 배경 유지."
+    },
+    {
+      "file": "tiles/welcome-egg.png",
+      "source": "image_gen으로 제작한 Jellyhouse 전용 환영 선물 알",
+      "status": "prototype",
+      "note": "투명 배경 PNG 원본. 크림 껍데기·세이지 반점·리본·밀 이삭 메달. 기존 알·고양이 원본은 변경하지 않음."
+    }
+  ],
+  "guest_count": 35,
+  "guest_catalogue": "game/cats/catalogue.json"
+}
