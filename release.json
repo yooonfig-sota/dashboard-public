@@ -1,20 +1,6 @@
-{
-  "branch": "feat/minigame-memory-box-integrated",
-  "fullCommit": "e6a78a1e081b8aaf50a1a45df912ca40d57d68bc",
-  "commit": "e6a78a1",
-  "deployedAt": "2026-12-28T03:33:49Z",
-  "release": "cat-modal-flower-equip-layout-2026-12-29",
-  "sourceCommit": "6b7df4f6c1eb12cf969e1e6be5048b7e663fd796",
-  "sourceBranch": "feat/minigame-memory-box-integrated",
-  "implementationCommit": "6b7df4f",
-  "workerVersion": "7c599db4-f3d3-4cb9-9eeb-1dcd10851564",
-  "workerSourceCommit": "6b7df4f6c1eb12cf969e1e6be5048b7e663fd796",
-  "previousWorkerVersion": "cb3d2591-c398-420d-b1a8-e05b6786a89f",
-  "previousPagesCommit": "90b02b179df5ca938257956101f967b593b2658d",
-  "includedPRs": [
-    429,
-    431,
-    433
-  ],
-  "builtAt": "2026-12-28T23:12:25.690Z"
+﻿{
+    "deployedAt":  "2026-12-29T06:42:14Z",
+    "source":  "feat/minigame-memory-box-integrated",
+    "pr":  435,
+    "commit":  "d50e6ca"
 }
