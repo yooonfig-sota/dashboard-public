@@ -1,6 +1,6 @@
 ﻿{
-    "deployedAt":  "2026-12-30T03:58:36Z",
-    "source":  "feat/minigame-memory-box-integrated",
-    "pr":  441,
-    "commit":  "fa000a0"
+    "deployedAt":  "2026-12-30T10:30:23.636Z",
+    "shortCommit":  "afab0c6",
+    "commit":  "afab0c6956b7fd9865b43461969db6bef5665b12",
+    "branch":  "feat/minigame-memory-box-integrated"
 }
