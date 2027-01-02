@@ -1,4 +1,4 @@
-:HL["/dashboard-public/_next/static/chunks/3cfo8kkfcs8c2.css","style"]
+:HL["/dashboard-public/_next/static/chunks/0xija745ymq1-.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"cats","h":96,"c":"$Q2"}]]
-0:{"b":"IfLb1gt7UCBq6orDRqSyb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"esCal2-Y3JeOsp642TiIz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
